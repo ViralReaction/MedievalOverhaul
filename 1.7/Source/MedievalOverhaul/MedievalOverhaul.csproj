@@ -1,0 +1,68 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <Configuration Condition="'$(Configuration)' == ''">Debug</Configuration>
+
+        <TargetFramework>net10.0</TargetFramework>
+        <LangVersion>14</LangVersion>
+
+        <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+        <GenerateDependencyFile>false</GenerateDependencyFile>
+        <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+
+        <Platform Condition="'$(Platform)' == ''">AnyCPU</Platform>
+
+       <ProjectGuid>{97FA1308-3ED7-41D8-827D-0CC3A3291EE8}</ProjectGuid>
+
+        <OutputType>Library</OutputType>
+        <AppDesignerFolder>Properties</AppDesignerFolder>
+
+        <RootNamespace>MedievalOverhaul</RootNamespace>
+		<AssemblyName>MedievalOverhaul</AssemblyName>
+
+        <FileAlignment>512</FileAlignment>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+        <PlatformTarget>AnyCPU</PlatformTarget>
+        <DebugSymbols>true</DebugSymbols>
+        <DebugType>full</DebugType>
+        <Optimize>false</Optimize>
+        <OutputPath>..\1.7\Assemblies\</OutputPath>
+        <DefineConstants>DEBUG;TRACE</DefineConstants>
+        <ErrorReport>prompt</ErrorReport>
+        <WarningLevel>4</WarningLevel>
+    </PropertyGroup>
+    <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+        <PlatformTarget>AnyCPU</PlatformTarget>
+        <DebugType>pdbonly</DebugType>
+        <Optimize>true</Optimize>
+        <OutputPath>..\..\..\1.7\Assemblies\</OutputPath>
+        <DefineConstants>TRACE</DefineConstants>
+        <ErrorReport>prompt</ErrorReport>
+        <WarningLevel>4</WarningLevel>
+    </PropertyGroup>
+    <ItemGroup>
+        <PackageReference Include="Krafs.Publicizer" Version="2.3.2">
+            <PrivateAssets>all</PrivateAssets>
+            <IncludeAssets>runtime; build; native; contentfiles; analyzers; buildtransitive</IncludeAssets>
+        </PackageReference>
+        <PackageReference Include="Krafs.Rimworld.Ref" Version="1.7.5028" />
+        <PackageReference Include="Lib.Harmony" Version="3.0.0-rc.10" />
+    </ItemGroup>
+	<ItemGroup>
+		<Reference Include="ProcessorFramework">
+		  <HintPath>..\..\..\..\3818640415\1.7\Assemblies\ProcessorFramework.dll</HintPath>
+		</Reference>
+		<Reference Include="VEF">
+		  <HintPath>..\..\..\..\VanillaExpandedFramework\1.7\Assemblies\VEF.dll</HintPath>
+		</Reference>
+	</ItemGroup>
+
+
+
+    <ItemGroup>
+        <Publicize Include="Assembly-CSharp"/>
+    </ItemGroup>
+
+
+</Project>
